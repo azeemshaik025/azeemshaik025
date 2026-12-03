@@ -4,6 +4,8 @@ Backend engineer at Garden, building the solver systems that settle cross-chain 
 
 Most of my work is building distributed, deterministic systems in Rust, heavy on concurrency, low-latency execution, and event-driven design, with a hard focus on correctness. The kind where a subtle bug can move real money the wrong way.
 
+Lately I'm going deeper into agentic development workflows and AI security.
+
 ---
 
 I also spend time in open source. Some recent work:
@@ -16,4 +18,4 @@ I also spend time in open source. Some recent work:
 
 ---
 
-Rust · Distributed Systems · Open Source Software
+Rust · Distributed Systems · Agentic Workflows · AI Security
